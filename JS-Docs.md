@@ -1,5 +1,3 @@
-# JS Docs
-
 These are docs to be used when using the custom code block (part of Snap Hack) in Blockly.
 
 ## Motion
